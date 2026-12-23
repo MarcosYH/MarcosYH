@@ -7,12 +7,12 @@ module.exports = `<p align="center">
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="88%" alt="Terminal: Marcos YEHOUESSI, full-stack developer, based in the South of France, ISEN engineering year 3, TypeScript, Python and Dart" />
+  <img src="./assets/terminal.svg" width="88%" alt="Terminal: Marcos YEHOUESSI, data engineering student, based in the South of France, ISEN engineering year 3, TypeScript, Python and Dart" />
 </p>
 
 ## Now
 
-Full-stack developer and engineering student at ISEN. I work across the stack: web and mobile interfaces, APIs, and the LLM features that plug into them.
+Data engineering student at ISEN. I work on web and mobile interfaces, APIs, and the LLM features that plug into them.
 
 - **Studying:** 3rd year of the engineering cycle at ISEN (2026–2027)
 - **Based in:** South of France
